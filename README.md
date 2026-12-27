@@ -6,8 +6,8 @@
 
 <a href="https://github.com/Shoislam0311"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&pause=1800&color=7A57DC&center=true&vCenter=true&width=520&lines=aniraku%3A+anime+for+web+%2B+android;trk0%3A+ad-free+music+for+android" alt="Typing animation" /></a>
 
-<a href="https://github.com/Shoislam0311"><img src="https://komarev.com/ghpvc/?username=Shoislam0311&style=flat-square&color=3F3F46&abbreviated=true&label=visitors" alt="visitor count" /></a>
-<img src="https://img.shields.io/badge/Patuakhali%2C%20Bangladesh-GMT%2B6-3F3F46?style=flat-square" alt="Patuakhali, Bangladesh · GMT+6" />
+<a href="https://github.com/Shoislam0311"><img src="https://komarev.com/ghpvc/?username=Shoislam0311&style=flat-square&color=18181B&abbreviated=true&label=visitors" alt="visitor count" /></a>
+<img src="https://img.shields.io/badge/Patuakhali%2C%20Bangladesh-GMT%2B6-18181B?style=flat-square" alt="Patuakhali, Bangladesh · GMT+6" />
 
 </div>
 
@@ -19,21 +19,13 @@ open-source developer from bangladesh. i build anime and music apps, and the api
 - **learning** — rust, system design, and fewer dependencies
 - **listening** — one song on repeat until everyone around me is tired of it
 
-<div align="center">
-
-<img src="./assets/reference/elliottophellia/mid-banner.webp" width="620" alt="anime fan-art panel" />
-
-</div>
-
 ## projects
 
 - **[TrK0](https://github.com/Shoislam0311/TrK0)** — ad-free music player for android. rust engine, react native shell, no servers. <a href="https://github.com/Shoislam0311/TrK0/releases"><img src="https://img.shields.io/github/v/release/Shoislam0311/TrK0?style=flat-square&label=release&labelColor=18181B&color=D71921" alt="TrK0 latest release" /></a> <img src="https://img.shields.io/github/stars/Shoislam0311/TrK0?style=flat-square&label=stars&labelColor=18181B&color=D71921" alt="TrK0 stars" />
 - **[Aniraku](https://github.com/Aniraku/Aniraku)** — anime streaming web client: catalog, schedules, playback, watch history. react, vite, graphql. <img src="https://img.shields.io/github/stars/Aniraku/Aniraku?style=flat-square&label=stars&labelColor=18181B&color=6D4FD6" alt="Aniraku stars" />
-- **[Aniraku-App](https://github.com/Aniraku/Aniraku-App)** — android client: native playback, library, downloads. expo, react native. <a href="https://github.com/Aniraku/Aniraku-App/releases"><img src="https://img.shields.io/github/v/release/Aniraku/Aniraku-App?style=flat-square&label=release&labelColor=18181B&color=6D4FD6" alt="Aniraku-App latest release" /></a> <img src="https://img.shields.io/github/downloads/Aniraku/Aniraku-App/total?style=flat-square&label=downloads&labelColor=18181B&color=6D4FD6" alt="Aniraku-App downloads" /> <img src="https://img.shields.io/github/stars/Aniraku/Aniraku-App?style=flat-square&label=stars&labelColor=18181B&color=6D4FD6" alt="Aniraku-App stars" />
+- **[Aniraku-App](https://github.com/Aniraku/Aniraku-App)** — android client. expo, react native. <a href="https://github.com/Aniraku/Aniraku-App/releases"><img src="https://img.shields.io/github/v/release/Aniraku/Aniraku-App?style=flat-square&label=release&labelColor=18181B&color=6D4FD6" alt="Aniraku-App latest release" /></a> <img src="https://img.shields.io/github/downloads/Aniraku/Aniraku-App/total?style=flat-square&label=downloads&labelColor=18181B&color=6D4FD6" alt="Aniraku-App downloads" /> <img src="https://img.shields.io/github/stars/Aniraku/Aniraku-App?style=flat-square&label=stars&labelColor=18181B&color=6D4FD6" alt="Aniraku-App stars" />
 - **[Aniraku-Backend](https://github.com/Aniraku/Aniraku-Backend)** — go backend: auth, metadata, streaming providers, tmdb fallback. <img src="https://img.shields.io/github/stars/Aniraku/Aniraku-Backend?style=flat-square&label=stars&labelColor=18181B&color=6D4FD6" alt="Aniraku-Backend stars" />
 - **[Anilist-Mirror](https://github.com/Shoislam0311/anilist-offline-db)** — offline anilist database with a [full graphql api](https://graphql.aniraku.tech) and no rate limits. node, graphql. <img src="https://img.shields.io/github/stars/Shoislam0311/anilist-offline-db?style=flat-square&label=stars&labelColor=18181B&color=6D4FD6" alt="Anilist-Mirror stars" />
-
-where to find them — [aniraku.tech](https://www.aniraku.tech/) · [aniraku for android](https://github.com/Aniraku/Aniraku-App/releases) · [trk0 for android](https://github.com/Shoislam0311/TrK0/releases) · [mirror api](https://graphql.aniraku.tech)
 
 a look inside the two repos i spend the most time in:
 
@@ -60,28 +52,25 @@ aniraku-backend/internal
 
 <div align="center">
 
-<a href="https://www.typescriptlang.org/"><img src="https://skillicons.dev/icons?i=ts" width="46" alt="TypeScript" /></a>
-<a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react" width="46" alt="React" /></a>
-<a href="https://vite.dev/"><img src="https://skillicons.dev/icons?i=vite" width="46" alt="Vite" /></a>
-<a href="https://tailwindcss.com/"><img src="https://skillicons.dev/icons?i=tailwind" width="46" alt="Tailwind CSS" /></a>
-<a href="https://graphql.org/"><img src="https://skillicons.dev/icons?i=graphql" width="46" alt="GraphQL" /></a>
+<a href="https://www.typescriptlang.org/"><img src="https://skillicons.dev/icons?i=ts" width="48" alt="TypeScript" /></a>
+<a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react" width="48" alt="React" /></a>
+<a href="https://vite.dev/"><img src="https://skillicons.dev/icons?i=vite" width="48" alt="Vite" /></a>
+<a href="https://tailwindcss.com/"><img src="https://skillicons.dev/icons?i=tailwind" width="48" alt="Tailwind CSS" /></a>
+<a href="https://nodejs.org/"><img src="https://skillicons.dev/icons?i=nodejs" width="48" alt="Node.js" /></a>
+<a href="https://graphql.org/"><img src="https://skillicons.dev/icons?i=graphql" width="48" alt="GraphQL" /></a>
+<a href="https://supabase.com/"><img src="https://skillicons.dev/icons?i=supabase" width="48" alt="Supabase" /></a>
+<a href="https://www.postgresql.org/"><img src="https://skillicons.dev/icons?i=postgres" width="48" alt="PostgreSQL" /></a>
 
 <br />
 
-<a href="https://www.rust-lang.org/"><img src="https://skillicons.dev/icons?i=rust" width="46" alt="Rust" /></a>
-<a href="https://go.dev/"><img src="https://skillicons.dev/icons?i=go" width="46" alt="Go" /></a>
-<a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" width="46" alt="Python" /></a>
-<a href="https://nodejs.org/"><img src="https://skillicons.dev/icons?i=nodejs" width="46" alt="Node.js" /></a>
-<a href="https://supabase.com/"><img src="https://skillicons.dev/icons?i=supabase" width="46" alt="Supabase" /></a>
-<a href="https://www.postgresql.org/"><img src="https://skillicons.dev/icons?i=postgres" width="46" alt="PostgreSQL" /></a>
-
-<br />
-
-<a href="https://www.docker.com/"><img src="https://skillicons.dev/icons?i=docker" width="46" alt="Docker" /></a>
-<a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" width="46" alt="Git" /></a>
-<a href="https://github.com/features/actions"><img src="https://skillicons.dev/icons?i=githubactions" width="46" alt="GitHub Actions" /></a>
-<a href="https://vercel.com/"><img src="https://skillicons.dev/icons?i=vercel" width="46" alt="Vercel" /></a>
-<a href="https://www.linux.org/"><img src="https://skillicons.dev/icons?i=linux" width="46" alt="Linux" /></a>
+<a href="https://www.rust-lang.org/"><img src="https://skillicons.dev/icons?i=rust" width="48" alt="Rust" /></a>
+<a href="https://go.dev/"><img src="https://skillicons.dev/icons?i=go" width="48" alt="Go" /></a>
+<a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" width="48" alt="Python" /></a>
+<a href="https://www.docker.com/"><img src="https://skillicons.dev/icons?i=docker" width="48" alt="Docker" /></a>
+<a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" width="48" alt="Git" /></a>
+<a href="https://github.com/features/actions"><img src="https://skillicons.dev/icons?i=githubactions" width="48" alt="GitHub Actions" /></a>
+<a href="https://vercel.com/"><img src="https://skillicons.dev/icons?i=vercel" width="48" alt="Vercel" /></a>
+<a href="https://www.linux.org/"><img src="https://skillicons.dev/icons?i=linux" width="48" alt="Linux" /></a>
 
 </div>
 
@@ -119,8 +108,8 @@ aniraku-backend/internal
   <img src="https://raw.githubusercontent.com/Shoislam0311/Shoislam0311/output/github-contribution-grid-snake.svg" alt="Contribution snake animation" />
 </picture>
 
-<br /><br />
+<br />
 
-<img src="./assets/reference/elliottophellia/bottom-banner.webp" width="660" alt="anime fan-art footer" />
+<img src="./assets/reference/elliottophellia/bottom-banner.webp" alt="anime fan-art footer" />
 
 </div>
