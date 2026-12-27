@@ -14,9 +14,9 @@
   <path d="M36 56H864" stroke="#241C28" stroke-width="2"/>
   <text x="36" y="112" font-size="38" font-weight="700" fill="#F2F2F0">1,954</text>
   <text x="36" y="136" font-size="10.5" letter-spacing="2.2" fill="#8B8694">CONTRIBUTIONS / 365D</text>
-  <text x="246" y="112" font-size="38" font-weight="700" fill="#D71921">2</text>
+  <text x="246" y="112" font-size="38" font-weight="700" fill="#FF4D57">2</text>
   <text x="246" y="136" font-size="10.5" letter-spacing="2.2" fill="#8B8694">CURRENT STREAK</text>
-  <text x="456" y="112" font-size="38" font-weight="700" fill="#F2F2F0">12</text>
+  <text x="456" y="112" font-size="38" font-weight="700" fill="#A78BFA">12</text>
   <text x="456" y="136" font-size="10.5" letter-spacing="2.2" fill="#8B8694">LONGEST STREAK</text>
   <text x="666" y="112" font-size="38" font-weight="700" fill="#F2F2F0">49</text>
   <text x="666" y="136" font-size="10.5" letter-spacing="2.2" fill="#8B8694">STARS EARNED</text>

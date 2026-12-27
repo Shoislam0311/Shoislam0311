@@ -4,7 +4,7 @@
 
 <img src="./assets/reference/innng/profile-wide.webp" alt="anime fan-art banner" />
 
-<a href="https://github.com/Shoislam0311"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&pause=1800&color=767080&center=true&vCenter=true&width=520&lines=aniraku%3A+anime+for+web+%2B+android;trk0%3A+ad-free+music+for+android" alt="Typing animation" /></a>
+<a href="https://github.com/Shoislam0311"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&pause=1800&color=7A57DC&center=true&vCenter=true&width=520&lines=aniraku%3A+anime+for+web+%2B+android;trk0%3A+ad-free+music+for+android" alt="Typing animation" /></a>
 
 <a href="https://github.com/Shoislam0311"><img src="https://komarev.com/ghpvc/?username=Shoislam0311&style=flat-square&color=3F3F46&abbreviated=true&label=visitors" alt="visitor count" /></a>
 <img src="https://img.shields.io/badge/Patuakhali%2C%20Bangladesh-GMT%2B6-3F3F46?style=flat-square" alt="Patuakhali, Bangladesh · GMT+6" />
@@ -19,13 +19,19 @@ open-source developer from bangladesh. i build anime and music apps, and the api
 - **learning** — rust, system design, and fewer dependencies
 - **listening** — one song on repeat until everyone around me is tired of it
 
+<div align="center">
+
+<img src="./assets/reference/elliottophellia/mid-banner.webp" width="620" alt="anime fan-art panel" />
+
+</div>
+
 ## projects
 
-- **[TrK0](https://github.com/Shoislam0311/TrK0)** — ad-free music player for android. rust engine, react native shell, no servers. <img src="https://img.shields.io/github/v/release/Shoislam0311/TrK0?style=flat-square&label=release&labelColor=3F3F46&color=D4D4D8" alt="TrK0 latest release" /> <img src="https://img.shields.io/github/stars/Shoislam0311/TrK0?style=flat-square&label=stars&labelColor=3F3F46&color=D4D4D8" alt="TrK0 stars" />
-- **[Aniraku](https://github.com/Aniraku/Aniraku)** — anime streaming web client: catalog, schedules, playback, watch history. react, vite, graphql. <img src="https://img.shields.io/github/stars/Aniraku/Aniraku?style=flat-square&label=stars&labelColor=3F3F46&color=D4D4D8" alt="Aniraku stars" />
-- **[Aniraku-App](https://github.com/Aniraku/Aniraku-App)** — android client: native playback, library, downloads. expo, react native. <img src="https://img.shields.io/github/v/release/Aniraku/Aniraku-App?style=flat-square&label=release&labelColor=3F3F46&color=D4D4D8" alt="Aniraku-App latest release" /> <img src="https://img.shields.io/github/downloads/Aniraku/Aniraku-App/total?style=flat-square&label=downloads&labelColor=3F3F46&color=D4D4D8" alt="Aniraku-App downloads" /> <img src="https://img.shields.io/github/stars/Aniraku/Aniraku-App?style=flat-square&label=stars&labelColor=3F3F46&color=D4D4D8" alt="Aniraku-App stars" />
-- **[Aniraku-Backend](https://github.com/Aniraku/Aniraku-Backend)** — go backend: auth, metadata, streaming providers, tmdb fallback. <img src="https://img.shields.io/github/stars/Aniraku/Aniraku-Backend?style=flat-square&label=stars&labelColor=3F3F46&color=D4D4D8" alt="Aniraku-Backend stars" />
-- **[Anilist-Mirror](https://github.com/Shoislam0311/anilist-offline-db)** — offline anilist database with a [full graphql api](https://graphql.aniraku.tech) and no rate limits. node, graphql. <img src="https://img.shields.io/github/stars/Shoislam0311/anilist-offline-db?style=flat-square&label=stars&labelColor=3F3F46&color=D4D4D8" alt="Anilist-Mirror stars" />
+- **[TrK0](https://github.com/Shoislam0311/TrK0)** — ad-free music player for android. rust engine, react native shell, no servers. <a href="https://github.com/Shoislam0311/TrK0/releases"><img src="https://img.shields.io/github/v/release/Shoislam0311/TrK0?style=flat-square&label=release&labelColor=18181B&color=D71921" alt="TrK0 latest release" /></a> <img src="https://img.shields.io/github/stars/Shoislam0311/TrK0?style=flat-square&label=stars&labelColor=18181B&color=D71921" alt="TrK0 stars" />
+- **[Aniraku](https://github.com/Aniraku/Aniraku)** — anime streaming web client: catalog, schedules, playback, watch history. react, vite, graphql. <img src="https://img.shields.io/github/stars/Aniraku/Aniraku?style=flat-square&label=stars&labelColor=18181B&color=6D4FD6" alt="Aniraku stars" />
+- **[Aniraku-App](https://github.com/Aniraku/Aniraku-App)** — android client: native playback, library, downloads. expo, react native. <a href="https://github.com/Aniraku/Aniraku-App/releases"><img src="https://img.shields.io/github/v/release/Aniraku/Aniraku-App?style=flat-square&label=release&labelColor=18181B&color=6D4FD6" alt="Aniraku-App latest release" /></a> <img src="https://img.shields.io/github/downloads/Aniraku/Aniraku-App/total?style=flat-square&label=downloads&labelColor=18181B&color=6D4FD6" alt="Aniraku-App downloads" /> <img src="https://img.shields.io/github/stars/Aniraku/Aniraku-App?style=flat-square&label=stars&labelColor=18181B&color=6D4FD6" alt="Aniraku-App stars" />
+- **[Aniraku-Backend](https://github.com/Aniraku/Aniraku-Backend)** — go backend: auth, metadata, streaming providers, tmdb fallback. <img src="https://img.shields.io/github/stars/Aniraku/Aniraku-Backend?style=flat-square&label=stars&labelColor=18181B&color=6D4FD6" alt="Aniraku-Backend stars" />
+- **[Anilist-Mirror](https://github.com/Shoislam0311/anilist-offline-db)** — offline anilist database with a [full graphql api](https://graphql.aniraku.tech) and no rate limits. node, graphql. <img src="https://img.shields.io/github/stars/Shoislam0311/anilist-offline-db?style=flat-square&label=stars&labelColor=18181B&color=6D4FD6" alt="Anilist-Mirror stars" />
 
 where to find them — [aniraku.tech](https://www.aniraku.tech/) · [aniraku for android](https://github.com/Aniraku/Aniraku-App/releases) · [trk0 for android](https://github.com/Shoislam0311/TrK0/releases) · [mirror api](https://graphql.aniraku.tech)
 
@@ -93,13 +99,13 @@ aniraku-backend/internal
 
 <div align="center">
 
-<a href="https://www.aniraku.tech/"><img src="https://img.shields.io/badge/aniraku.tech-3F3F46?style=flat-square" alt="aniraku.tech" /></a>
-<a href="https://discord.gg/kFqj9R9Ft"><img src="https://img.shields.io/badge/discord-3F3F46?style=flat-square&logo=discord&logoColor=white" alt="Discord" /></a>
-<a href="https://open.spotify.com/playlist/4Yc7qGDZ0v1WICx1d0rHjx"><img src="https://img.shields.io/badge/spotify-3F3F46?style=flat-square&logo=spotify&logoColor=white" alt="Spotify" /></a>
-<a href="https://x.com/sho_islam0311"><img src="https://img.shields.io/badge/x-3F3F46?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
-<a href="https://www.instagram.com/sho.islam0311/"><img src="https://img.shields.io/badge/instagram-3F3F46?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<a href="https://www.threads.com/@sho.islam0311"><img src="https://img.shields.io/badge/threads-3F3F46?style=flat-square&logo=threads&logoColor=white" alt="Threads" /></a>
-<a href="mailto:sho.islam0311@gmail.com"><img src="https://img.shields.io/badge/email-3F3F46?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.aniraku.tech/"><img src="https://img.shields.io/badge/aniraku.tech-6D4FD6?style=flat-square" alt="aniraku.tech" /></a>
+<a href="https://discord.gg/kFqj9R9Ft"><img src="https://img.shields.io/badge/discord-6D4FD6?style=flat-square&logo=discord&logoColor=white" alt="Discord" /></a>
+<a href="https://open.spotify.com/playlist/4Yc7qGDZ0v1WICx1d0rHjx"><img src="https://img.shields.io/badge/spotify-6D4FD6?style=flat-square&logo=spotify&logoColor=white" alt="Spotify" /></a>
+<a href="https://x.com/sho_islam0311"><img src="https://img.shields.io/badge/x-6D4FD6?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
+<a href="https://www.instagram.com/sho.islam0311/"><img src="https://img.shields.io/badge/instagram-6D4FD6?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://www.threads.com/@sho.islam0311"><img src="https://img.shields.io/badge/threads-6D4FD6?style=flat-square&logo=threads&logoColor=white" alt="Threads" /></a>
+<a href="mailto:sho.islam0311@gmail.com"><img src="https://img.shields.io/badge/email-6D4FD6?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 

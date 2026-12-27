@@ -14,7 +14,8 @@ const INK = '#0B0A0C';
 const PAPER = '#F2F2F0';
 const MUTED = '#8B8694';
 const LINE = '#241C28';
-const RED = '#D71921';
+const RED = '#FF4D57';
+const VIOLET = '#A78BFA';
 const LEVELS = ['#211E24', '#38343D', '#57525C', '#857F8A', '#DAD5D0'];
 
 const headers = { Accept: 'application/vnd.github+json', 'User-Agent': 'showaib-stats', ...(TOKEN ? { Authorization: `Bearer ${TOKEN}` } : {}) };
@@ -80,7 +81,7 @@ const cells = weeks.map((week, wi) =>
 const tiles = [
   { value: num(total), label: 'CONTRIBUTIONS / 365D', fill: PAPER },
   { value: String(current), label: 'CURRENT STREAK', fill: RED },
-  { value: String(longest), label: 'LONGEST STREAK', fill: PAPER },
+  { value: String(longest), label: 'LONGEST STREAK', fill: VIOLET },
   { value: num(stars), label: 'STARS EARNED', fill: PAPER },
 ];
 
