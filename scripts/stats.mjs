@@ -14,9 +14,8 @@ const INK = '#0B0A0C';
 const PAPER = '#F2F2F0';
 const MUTED = '#8B8694';
 const LINE = '#241C28';
-const RED = '#FF4D57';
-const VIOLET = '#A78BFA';
-const LEVELS = ['#26202C', '#3A2A5E', '#5B41A8', '#8B6BE8', '#C4B5FD'];
+const RED = '#D71921';
+const LEVELS = ['#211E24', '#38343D', '#57525C', '#857F8A', '#DAD5D0'];
 
 const headers = { Accept: 'application/vnd.github+json', 'User-Agent': 'showaib-stats', ...(TOKEN ? { Authorization: `Bearer ${TOKEN}` } : {}) };
 
@@ -65,7 +64,7 @@ const font = (file, weight) => {
 };
 const FACE = font('jetbrains-mono-regular.woff2', 500) + font('jetbrains-mono-bold.woff2', 700);
 
-const num = (n) => (n >= 1000 ? `${(n / 1000).toFixed(1).replace(/\.0$/, '')}k` : String(n));
+const num = (n) => n.toLocaleString('en-US');
 const stamp = new Intl.DateTimeFormat('en-GB', { day: '2-digit', month: 'short', year: 'numeric' }).format(new Date()).toUpperCase();
 
 // 53 columns of 7 days, laid out by weekday so the strip reads like a calendar
@@ -81,7 +80,7 @@ const cells = weeks.map((week, wi) =>
 const tiles = [
   { value: num(total), label: 'CONTRIBUTIONS / 365D', fill: PAPER },
   { value: String(current), label: 'CURRENT STREAK', fill: RED },
-  { value: String(longest), label: 'LONGEST STREAK', fill: VIOLET },
+  { value: String(longest), label: 'LONGEST STREAK', fill: PAPER },
   { value: num(stars), label: 'STARS EARNED', fill: PAPER },
 ];
 
@@ -92,7 +91,7 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width
     <style>${FACE}text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,monospace}</style>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="${INK}"/>
-      <stop offset="1" stop-color="#170A0E"/>
+      <stop offset="1" stop-color="#131114"/>
     </linearGradient>
   </defs>
   <rect x="1" y="1" width="898" height="318" rx="22" fill="url(#bg)" stroke="${LINE}" stroke-width="2"/>
