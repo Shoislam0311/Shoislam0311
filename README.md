@@ -15,28 +15,70 @@
 
 ## About
 
-Open-source developer from Bangladesh. I build [Aniraku](https://www.aniraku.tech/), an anime streaming platform for web and Android, and [TrK0](https://github.com/Shoislam0311/TrK0), an ad-free music player for Android.
+Open-source developer from Bangladesh, building tools that stay free to use. I maintain [Aniraku](https://www.aniraku.tech/), an anime streaming platform for web and Android, and [TrK0](https://github.com/Shoislam0311/TrK0), an ad-free music player for Android.
 
-- **Building** — Aniraku (web, Android, API) and TrK0
-- **Focus** — Rust, Go, TypeScript, GraphQL
-- **Learning** — system design and fewer dependencies
+- **Aniraku** — a React web app, an Expo Android client, a Go service layer, and a self-hosted AniList metadata mirror.
+- **TrK0** — a Rust engine behind a React Native shell, with no server: streams, downloads, lyrics, and library stay on-device.
+- **Focus** — Rust, Go, TypeScript, GraphQL.
+- **Learning** — system design and fewer dependencies.
 
 ## Projects
 
-- **[TrK0](https://github.com/Shoislam0311/TrK0)** — unofficial, ad-free music player for Android. Rust engine, React Native shell, no servers. <a href="https://github.com/Shoislam0311/TrK0/releases"><img src="https://img.shields.io/github/v/release/Shoislam0311/TrK0?style=flat-square&label=release&labelColor=18181B&color=D71921" alt="TrK0 latest release" /></a> <img src="https://img.shields.io/github/downloads/Shoislam0311/TrK0/total?style=flat-square&label=downloads&labelColor=18181B&color=D71921" alt="TrK0 downloads" />
-- **[Aniraku](https://github.com/Aniraku/Aniraku)** — anime streaming platform: catalog, schedules, playback, watch history. React, Vite, GraphQL. <img src="https://img.shields.io/github/stars/Aniraku/Aniraku?style=flat-square&label=stars&labelColor=18181B&color=6D4FD6" alt="Aniraku stars" />
-- **[Aniraku-App](https://github.com/Aniraku/Aniraku-App)** — Android client for Aniraku. Expo, React Native. <a href="https://github.com/Aniraku/Aniraku-App/releases"><img src="https://img.shields.io/github/v/release/Aniraku/Aniraku-App?style=flat-square&label=release&labelColor=18181B&color=6D4FD6" alt="Aniraku-App latest release" /></a> <img src="https://img.shields.io/github/downloads/Aniraku/Aniraku-App/total?style=flat-square&label=downloads&labelColor=18181B&color=6D4FD6" alt="Aniraku-App downloads" /> <img src="https://img.shields.io/github/stars/Aniraku/Aniraku-App?style=flat-square&label=stars&labelColor=18181B&color=6D4FD6" alt="Aniraku-App stars" />
-- **[Aniraku-Backend](https://github.com/Aniraku/Aniraku-Backend)** — Go backend: auth, metadata, streaming providers, TMDB fallback. <img src="https://img.shields.io/github/stars/Aniraku/Aniraku-Backend?style=flat-square&label=stars&labelColor=18181B&color=6D4FD6" alt="Aniraku-Backend stars" />
-- **[Anilist-Mirror](https://github.com/Shoislam0311/anilist-offline-db)** — offline AniList database with a [full GraphQL API](https://graphql.aniraku.tech) and no rate limits. Node, GraphQL. <img src="https://img.shields.io/github/stars/Shoislam0311/anilist-offline-db?style=flat-square&label=stars&labelColor=18181B&color=6D4FD6" alt="Anilist-Mirror stars" />
+### Aniraku
+
+- **[Aniraku](https://github.com/Aniraku/Aniraku)** <a href="https://github.com/Aniraku/Aniraku"><img src="https://img.shields.io/github/stars/Aniraku/Aniraku?style=flat-square&label=stars&labelColor=18181B&color=6D4FD6" alt="Aniraku stars" /></a><br />
+  Web app for anime streaming: catalog, schedules, playback, watch history, ratings, and comments. `React` `Vite` `Apollo` `Supabase`
+- **[Aniraku-App](https://github.com/Aniraku/Aniraku-App)** <a href="https://github.com/Aniraku/Aniraku-App/releases"><img src="https://img.shields.io/github/v/release/Aniraku/Aniraku-App?style=flat-square&label=release&labelColor=18181B&color=6D4FD6" alt="Aniraku-App latest release" /></a> <a href="https://github.com/Aniraku/Aniraku-App/releases"><img src="https://img.shields.io/github/downloads/Aniraku/Aniraku-App/total?style=flat-square&label=downloads&labelColor=18181B&color=6D4FD6" alt="Aniraku-App downloads" /></a> <a href="https://github.com/Aniraku/Aniraku-App"><img src="https://img.shields.io/github/stars/Aniraku/Aniraku-App?style=flat-square&label=stars&labelColor=18181B&color=6D4FD6" alt="Aniraku-App stars" /></a><br />
+  Android client: native playback, offline downloads, provider fallback, AniList/MAL sync. `Expo` `React Native`
+- **[Aniraku-Backend](https://github.com/Aniraku/Aniraku-Backend)** <a href="https://github.com/Aniraku/Aniraku-Backend"><img src="https://img.shields.io/github/stars/Aniraku/Aniraku-Backend?style=flat-square&label=stars&labelColor=18181B&color=6D4FD6" alt="Aniraku-Backend stars" /></a><br />
+  Go service layer: auth, catalog, episode metadata, provider fan-out, and an allowlisted media proxy. `Go` `Chi` `Supabase`
+- **[Anilist-Mirror](https://github.com/Shoislam0311/anilist-offline-db)** <a href="https://github.com/Shoislam0311/anilist-offline-db"><img src="https://img.shields.io/github/stars/Shoislam0311/anilist-offline-db?style=flat-square&label=stars&labelColor=18181B&color=6D4FD6" alt="Anilist-Mirror stars" /></a><br />
+  Offline AniList database behind a drop-in GraphQL API with no rate limits, updated twice daily. `Node.js` `GraphQL` `SQLite`
+
+### TrK0
+
+- **[TrK0](https://github.com/Shoislam0311/TrK0)** <a href="https://github.com/Shoislam0311/TrK0/releases"><img src="https://img.shields.io/github/v/release/Shoislam0311/TrK0?style=flat-square&label=release&labelColor=18181B&color=D71921" alt="TrK0 latest release" /></a> <a href="https://github.com/Shoislam0311/TrK0/releases"><img src="https://img.shields.io/github/downloads/Shoislam0311/TrK0/total?style=flat-square&label=downloads&labelColor=18181B&color=D71921" alt="TrK0 downloads" /></a><br />
+  Ad-free, serverless music player for Android: 320 kbps sources, downloads, synced lyrics, on-device library. `Rust` `React Native` `UniFFI`
 
 ## Architecture
 
-Structure of the two repositories I work in most:
+### System Overview
+
+Aniraku is a client–server platform; TrK0 has no server and runs its whole engine on the device.
+
+```text
+Client        Aniraku Web (React · Vite) · Aniraku-App (Expo)
+              │
+              ▼
+Service       Aniraku-Backend (Go · chi)
+              ├── auth        Supabase JWT + JWKS
+              ├── catalog     Anilist-Mirror · GraphQL
+              ├── episodes    AniZip ↔ TMDB
+              ├── streaming   provider fan-out → verify
+              ├── proxy       allowlisted media gateway
+              └── account     Supabase Postgres + RLS
+```
+
+```text
+App           TrK0 (React Native · Expo)
+              │  UniFFI (Kotlin · Swift)
+              ▼
+Engine        trk0-core (Rust)
+              ├── InnerTube         search · browse · signed-in playback
+              ├── trk0-sources      JioSaavn 320 kbps · Audius · SoundCloud
+              ├── trk0-crypto       stream signature + decipher
+              ├── trk0-recognition  on-device fingerprinting + VAD
+              └── on-device         SQLite cache · downloads · lyrics
+```
+
+### Module Layout
+
+Key codebases, by directory:
 
 ```text
 trk0/crates
-├── trk0-core         innertube, search, lyrics, downloads, sqlite cache
-├── trk0-sources      jiosaavn 320k, lossless sources
+├── trk0-core         innertube, playback, lyrics, downloads, sqlite cache
+├── trk0-sources      jiosaavn 320k, audius, soundcloud
 ├── trk0-crypto       stream signature + decipher
 ├── trk0-recognition  on-device fingerprinting + VAD
 └── trk0-uniffi       kotlin + swift bindings
@@ -56,6 +98,8 @@ aniraku-backend/internal
 
 <div align="center">
 
+**Web & Data**
+
 <a href="https://www.typescriptlang.org/"><img src="https://skillicons.dev/icons?i=ts" width="48" alt="TypeScript" /></a>
 <a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react" width="48" alt="React" /></a>
 <a href="https://vite.dev/"><img src="https://skillicons.dev/icons?i=vite" width="48" alt="Vite" /></a>
@@ -66,6 +110,8 @@ aniraku-backend/internal
 <a href="https://www.postgresql.org/"><img src="https://skillicons.dev/icons?i=postgres" width="48" alt="PostgreSQL" /></a>
 
 <br />
+
+**Systems & Tooling**
 
 <a href="https://www.rust-lang.org/"><img src="https://skillicons.dev/icons?i=rust" width="48" alt="Rust" /></a>
 <a href="https://go.dev/"><img src="https://skillicons.dev/icons?i=go" width="48" alt="Go" /></a>
