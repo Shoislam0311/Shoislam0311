@@ -124,30 +124,30 @@ Key directories in the two largest codebases.
 
 ```text
 trk0/
-├── apps/mobile          React Native + Expo client (MissingCore fork)
-├── crates
-│   ├── trk0-core        engine: innertube, playback, lyrics, downloads
-│   ├── trk0-sources     jiosaavn 320k, audius, soundcloud
-│   ├── trk0-crypto      stream signature + decipher helpers
-│   ├── trk0-recognition on-device audio recognition + VAD
-│   └── trk0-uniffi      kotlin + swift bindings
-├── brand                identity masters and asset generators
-└── reference            upstream porting reference
+├── apps/mobile            React Native + Expo client (MissingCore fork)
+├── crates                 
+│   ├── trk0-core          engine: innertube, playback, lyrics, downloads
+│   ├── trk0-sources       jiosaavn 320k, audius, soundcloud
+│   ├── trk0-crypto        stream signature + decipher helpers
+│   ├── trk0-recognition   on-device audio recognition + VAD
+│   └── trk0-uniffi        kotlin + swift bindings
+├── brand                  identity masters and asset generators
+└── reference              upstream porting reference
 ```
 
 **Aniraku-Backend**
 
 ```text
 aniraku-backend/
-└── internal
-    ├── api              chi router + v1 handlers
-    ├── auth             jwks, jwt middleware
-    ├── config           config loading
-    ├── core             models + errors
-    ├── metadata         anilist client
-    ├── netguard         outbound http, ssrf guard
-    ├── streaming        provider resolvers
-    └── tmdb             search + mal fallback
+└── internal               
+    ├── api                chi router + v1 handlers
+    ├── auth               jwks, jwt middleware
+    ├── config             config loading
+    ├── core               models + errors
+    ├── metadata           anilist client
+    ├── netguard           outbound http, ssrf guard
+    ├── streaming          provider resolvers
+    └── tmdb               search + mal fallback
 ```
 
 ## Stack
