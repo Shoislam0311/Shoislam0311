@@ -34,7 +34,11 @@ Two products, five repositories — all open source.
   <a href="https://github.com/Aniraku/Aniraku-App"><img src="https://img.shields.io/github/stars/Aniraku/Aniraku-App?style=flat-square&label=stars&labelColor=18181B&color=6D4FD6" alt="Aniraku-App stars" /></a>
 </p>
 
-<a href="https://aniraku.github.io/Aniraku-App/"><img src="./assets/projects/aniraku.webp" alt="Aniraku Android Home screen with a featured title, Continue Watching, and Trending Now" /></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/aniraku-dark.webp" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/projects/aniraku-light.webp" />
+  <img src="./assets/projects/aniraku-light.webp" alt="Aniraku for Android: Home, Search, and Episode schedule screens" />
+</picture>
 
 An open-source anime platform for web and Android. Discovery, weekly schedules, playback with provider fallback, watch history, ratings, comments, and AniList/MAL sync. The Android app has no ads, no tracking, and no sign-up wall.
 
@@ -49,7 +53,11 @@ An open-source anime platform for web and Android. Discovery, weekly schedules, 
   <a href="https://github.com/Shoislam0311/TrK0"><img src="https://img.shields.io/github/stars/Shoislam0311/TrK0?style=flat-square&label=stars&labelColor=18181B&color=D71921" alt="TrK0 stars" /></a>
 </p>
 
-<a href="https://shoislam0311.github.io/TrK0/"><img src="./assets/projects/trk0.webp" alt="TrK0 player preview with synced lyrics, plus Flow, Audio Lab, and Downloads" /></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/trk0-dark.webp" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/projects/trk0-light.webp" />
+  <img src="./assets/projects/trk0-light.webp" alt="TrK0 interface previews: now playing with synced lyrics and the Audio Lab equalizer" />
+</picture>
 
 A serverless, ad-free music player for Android. JioSaavn at 320 kbps, Audius, SoundCloud, and an optional signed-in YouTube Music resolve on the device, alongside downloads, word-synced lyrics, Flow autoplay, and a 10-band EQ.
 
