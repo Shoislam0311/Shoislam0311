@@ -26,7 +26,24 @@ Open-source developer from Bangladesh, building anime and music software that st
 
 Two products, five repositories — all open source.
 
-### Aniraku
+### Aniraku Web
+
+<p>
+  <a href="https://github.com/Aniraku/Aniraku"><img src="https://img.shields.io/github/stars/Aniraku/Aniraku?style=flat-square&label=stars&labelColor=18181B&color=6D4FD6" alt="Aniraku stars" /></a>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/aniraku-web-dark.webp" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/projects/aniraku-web-light.webp" />
+  <img src="./assets/projects/aniraku-web-light.webp" alt="Aniraku web app: genre tiles and the Top Airing catalog" />
+</picture>
+
+The React web client: discovery, schedules, playback, watch history, ratings, bookmarks, comments, and recommendations. Installs as a PWA and ships with Dark, AniList, and Catppuccin themes.
+
+**Links** — [aniraku.tech](https://www.aniraku.tech/) · [Source](https://github.com/Aniraku/Aniraku)  
+**Stack** — React, Vite, Apollo, Tailwind CSS, Supabase, GraphQL
+
+### Aniraku-App
 
 <p>
   <a href="https://github.com/Aniraku/Aniraku-App/releases/latest"><img src="https://img.shields.io/github/v/release/Aniraku/Aniraku-App?style=flat-square&label=release&labelColor=18181B&color=6D4FD6" alt="Aniraku-App latest release" /></a>
@@ -35,15 +52,26 @@ Two products, five repositories — all open source.
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/aniraku-dark.webp" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/projects/aniraku-light.webp" />
-  <img src="./assets/projects/aniraku-light.webp" alt="Aniraku for Android: Home, Search, and Episode schedule screens" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/aniraku-app-dark.webp" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/projects/aniraku-app-light.webp" />
+  <img src="./assets/projects/aniraku-app-light.webp" alt="Aniraku for Android: Home, Search, and Episode schedule screens" />
 </picture>
 
-An open-source anime platform for web and Android. Discovery, weekly schedules, playback with provider fallback, watch history, ratings, comments, and AniList/MAL sync. The Android app has no ads, no tracking, and no sign-up wall.
+The Android client: AniSkip, multi-provider playback with quality selection, subtitle controls, and offline downloads. No ads, no tracking, and no sign-up wall.
 
-**Links** — [Web app](https://www.aniraku.tech/) · [Android site](https://aniraku.github.io/Aniraku-App/) · [Aniraku](https://github.com/Aniraku/Aniraku) · [Aniraku-App](https://github.com/Aniraku/Aniraku-App) · [Aniraku-Backend](https://github.com/Aniraku/Aniraku-Backend) · [AniList Offline DB](https://github.com/Shoislam0311/anilist-offline-db)  
-**Stack** — React, Vite, Apollo, Expo, Go, GraphQL, Supabase, SQLite
+**Links** — [Android site](https://aniraku.github.io/Aniraku-App/) · [Source](https://github.com/Aniraku/Aniraku-App) · [Releases](https://github.com/Aniraku/Aniraku-App/releases)  
+**Stack** — Expo, React Native, TypeScript, Supabase
+
+### Aniraku-Backend
+
+<p>
+  <a href="https://github.com/Aniraku/Aniraku-Backend"><img src="https://img.shields.io/github/stars/Aniraku/Aniraku-Backend?style=flat-square&label=stars&labelColor=18181B&color=6D4FD6" alt="Aniraku-Backend stars" /></a>
+</p>
+
+The Go API behind both clients, shipped as one binary: Supabase JWT verification over JWKS, catalog data from AniList, AniZip, and TMDB, provider fan-out for playback with verification and fallback, and an allowlisted media proxy with an SSRF guard. Account data lives in Supabase Postgres with row-level security.
+
+**Links** — [Source](https://github.com/Aniraku/Aniraku-Backend) · [AniList Offline DB](https://github.com/Shoislam0311/anilist-offline-db)  
+**Stack** — Go, Chi, Supabase, AniList GraphQL, TMDB, AniZip
 
 ### TrK0
 
