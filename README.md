@@ -90,6 +90,8 @@ aniraku-backend/internal
   <img width="720" src="https://streak-stats.demolab.com/?user=Shoislam0311&hide_border=true&border_radius=16&background=0B0A0C&border=241C28&stroke=241C28&ring=FF4D57&fire=FF4D57&currStreakNum=F2F2F0&sideNums=F2F2F0&currStreakLabel=FF4D57&sideLabels=F2F2F0&dates=8B8694&disable_animations=true&card_width=720&card_height=190" alt="Contribution streaks: total contributions, current streak, longest streak" />
 </picture>
 
+<br />
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Shoislam0311&bg_color=0B0A0C&color=8B8694&title_color=F2F2F0&line=FF4D57&point=A78BFA&area=true&area_color=D71921&border_color=241C28&radius=16&hide_border=true&days=30" />
   <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Shoislam0311&bg_color=F2F2F0&color=6B6660&title_color=0B0A0C&line=D71921&point=6D4FD6&area=true&area_color=D71921&border_color=E4E1DB&radius=16&hide_border=true&days=30" />
