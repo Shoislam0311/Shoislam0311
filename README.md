@@ -210,7 +210,7 @@ aniraku-backend/
 <a href="https://discord.gg/kFajq9R9Ft"><img src="https://img.shields.io/badge/Discord-26232B?style=flat-square&logo=discord&logoColor=5865F2" alt="Discord" /></a>
 <a href="https://open.spotify.com/playlist/4Yc7qGDZ0v1WICx1d0rHjx"><img src="https://img.shields.io/badge/Spotify-26232B?style=flat-square&logo=spotify&logoColor=1DB954" alt="Spotify" /></a>
 <a href="https://x.com/sho_islam0311"><img src="https://img.shields.io/badge/X-26232B?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
-<a href="https://www.instagram.com/sho.islam0311/"><img src="https://img.shields.io/badge/Instagram-26232B?style=flat-square&logo=instagram&logoColor=E4405F" alt="Instagram" /></a>
+<a href="https://www.instagram.com/sho.islam0/"><img src="https://img.shields.io/badge/Instagram-26232B?style=flat-square&logo=instagram&logoColor=E4405F" alt="Instagram" /></a>
 <a href="https://www.threads.com/@sho.islam0311"><img src="https://img.shields.io/badge/Threads-26232B?style=flat-square&logo=threads&logoColor=white" alt="Threads" /></a>
 <a href="mailto:sho.islam0311@gmail.com"><img src="https://img.shields.io/badge/Email-26232B?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" /></a>
 
